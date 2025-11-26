@@ -1,4 +1,4 @@
-# 🚀 HandsMen Threads – Elevating the Art of Sophistication in Men's Fashion
+# 👔 HandsMen Threads – Elevating the Art of Sophistication in Men's Fashion
 
 HandsMen Threads, a leading brand in men’s fashion, is using Salesforce to improve how the business runs and serve customers better. This project focuses on creating a strong and organized system to manage important information like products, stock, and orders, making sure data flows smoothly between departments.
 
@@ -58,7 +58,7 @@ Every night, the system updates orders, stock levels, and financial records auto
 
 ---
 
-## 🎯 Learning Outcomes
+## 📚 Learning Outcomes
 
 - Salesforce Data Modeling & Relationship Management  
 - Validation Rules & Data Quality Practices  
